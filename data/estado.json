@@ -1,0 +1,351 @@
+{
+ "corrida_utc": "2026-12-05T19:24:22.242043",
+ "modo": "completo",
+ "fuentes": {
+  "byma_intradia": {
+   "estado": "ok",
+   "filas": 0,
+   "ok_utc": "2026-12-05T19:12:37.590438"
+  },
+  "ambito_riesgo": {
+   "estado": "ok",
+   "filas": 30,
+   "ok_utc": "2026-12-05T19:12:37.758627"
+  },
+  "bcra": {
+   "estado": "ok",
+   "filas": 90633,
+   "ok_utc": "2026-12-05T19:12:58.372764"
+  },
+  "bcra_cny": {
+   "estado": "ok",
+   "filas": 729,
+   "ok_utc": "2026-12-05T19:13:03.679569"
+  },
+  "bcrd_embi": {
+   "estado": "ok",
+   "filas": 84351,
+   "ok_utc": "2026-12-05T19:13:05.500751"
+  },
+  "argentinadatos": {
+   "estado": "ok",
+   "filas": 15806,
+   "ok_utc": "2026-12-05T19:13:06.601698"
+  },
+  "byma_historicos": {
+   "estado": "ok",
+   "filas": 2910,
+   "ok_utc": "2026-12-05T19:13:11.552607"
+  },
+  "bonos_historicos": {
+   "estado": "ok",
+   "filas": 25634,
+   "ok_utc": "2026-12-05T19:13:55.074882"
+  },
+  "rofex_futuros": {
+   "estado": "ok",
+   "filas": 19590,
+   "ok_utc": "2026-12-05T19:14:18.743837"
+  },
+  "cammesa": {
+   "estado": "ok",
+   "filas": 1,
+   "ok_utc": "2026-12-05T19:14:20.232386"
+  },
+  "treasury": {
+   "estado": "ok",
+   "filas": 19205,
+   "ok_utc": "2026-12-05T19:14:28.460881"
+  },
+  "yahoo": {
+   "estado": "ok",
+   "filas": 141048,
+   "ok_utc": "2026-12-05T19:14:32.094152"
+  },
+  "byma_merval_web": {
+   "estado": "ok",
+   "filas": 1,
+   "ok_utc": "2026-12-05T19:14:32.229731"
+  },
+  "byma_indices": {
+   "estado": "PARCIAL",
+   "filas": 2,
+   "ok_utc": "2026-12-05T19:14:32.830404",
+   "error": "MSCI MERVAL: BYMA devolvió la cotización sin fecha; se conserva el último dato fechado",
+   "error_desde": "2026-12-05T07:43:11.802874"
+  },
+  "datos_gob": {
+   "estado": "ok",
+   "filas": 1842,
+   "ok_utc": "2026-12-05T19:15:10.264171"
+  },
+  "indec_ipc": {
+   "estado": "ok",
+   "filas": 238,
+   "ok_utc": "2026-12-05T19:15:13.441241"
+  },
+  "indec_emae": {
+   "estado": "ok",
+   "filas": 273,
+   "ok_utc": "2026-12-05T19:15:14.720744"
+  },
+  "indec_industria": {
+   "estado": "ok",
+   "filas": 3030,
+   "ok_utc": "2026-12-05T19:15:22.060389"
+  },
+  "indec_ica": {
+   "estado": "ok",
+   "filas": 884,
+   "ok_utc": "2026-12-05T19:15:23.816406"
+  },
+  "bls_cpi": {
+   "estado": "ok",
+   "filas": 153,
+   "ok_utc": "2026-12-05T19:15:24.302531"
+  },
+  "rem": {
+   "estado": "ok",
+   "filas": 324,
+   "ok_utc": "2026-12-05T19:15:25.772130"
+  },
+  "itcrm": {
+   "estado": "ok",
+   "filas": 32790,
+   "ok_utc": "2026-12-05T19:15:30.577588",
+   "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/itcrm-serie.xlsx"
+  },
+  "balance_cambiario": {
+   "estado": "ERROR",
+   "error": "ValueError: PDF BCRA: oleaginosas y cereales ausente o no unívoco",
+   "traza": "o/Tablero-macroecon-mico/pipeline/balance_pdf.py\", line 90, in consultar\n    valores = parsear(texto, fecha)\n              ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Tablero-macroecon-mico/Tablero-macroecon-mico/pipeline/balance_pdf.py\", line 76, in parsear\n    out['agro'] = saldo(t, r'(?<!excluyendo )oleaginos[ao]s y cereales.{0,110}?(ventas|compras) netas por usd\\s+' + n, 'oleaginosas y cereales')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Tablero-macroecon-mico/Tablero-macroecon-mico/pipeline/balance_pdf.py\", line 36, in saldo\n    raise ValueError(f'PDF BCRA: {nombre} ausente o no unívoco')\nValueError: PDF BCRA: oleaginosas y cereales ausente o no unívoco\n",
+   "error_desde": "2026-11-27T21:56:48.578970"
+  },
+  "a3_mae": {
+   "estado": "ok",
+   "filas": 5745,
+   "ok_utc": "2026-12-05T19:21:45.910992"
+  },
+  "servicio_deuda": {
+   "estado": "ok",
+   "filas": 24,
+   "ok_utc": "2026-12-05T19:21:45.912336"
+  },
+  "calendario_indec": {
+   "estado": "ok",
+   "filas": 157,
+   "ok_utc": "2026-12-05T19:21:49.861897"
+  },
+  "licitaciones": {
+   "estado": "ok",
+   "filas": 62,
+   "ok_utc": "2026-12-05T19:22:05.006155"
+  },
+  "lecaps": {
+   "estado": "ok",
+   "filas": 4347
+  },
+  "cer_bonos": {
+   "estado": "ok",
+   "filas": 3850,
+   "ok_utc": "2026-12-05T19:23:15.584109"
+  },
+  "byma_snapshots": {
+   "estado": "ok",
+   "filas": 0
+  },
+  "byma_cierres_iamc": {
+   "estado": "ok",
+   "filas": 1463,
+   "ultimo_cierre": "2026-12-04",
+   "ok_utc": "2026-12-05T19:23:18.117413"
+  },
+  "ampliacion": {
+   "estado": "ok",
+   "filas": 68,
+   "ok_utc": "2026-12-05T19:23:40.615393"
+  },
+  "ipom_fed": {
+   "estado": "ok",
+   "filas": 5988,
+   "variables": [
+    "ipom_fed_piso",
+    "ipom_fed_techo"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 2,
+   "hasta": {
+    "ipom_fed_piso": "2026-12-03",
+    "ipom_fed_techo": "2026-12-03"
+   }
+  },
+  "ipom_pce": {
+   "estado": "ok",
+   "filas": 826,
+   "variables": [
+    "ipom_pce_general",
+    "ipom_pce_general_ia",
+    "ipom_pce_general_mensual",
+    "ipom_pce_nucleo",
+    "ipom_pce_nucleo_ia",
+    "ipom_pce_nucleo_mensual"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 2,
+   "hasta": {
+    "ipom_pce_general": "2026-10-01",
+    "ipom_pce_general_mensual": "2026-10-01",
+    "ipom_pce_general_ia": "2026-10-01",
+    "ipom_pce_nucleo": "2026-10-01",
+    "ipom_pce_nucleo_mensual": "2026-10-01",
+    "ipom_pce_nucleo_ia": "2026-10-01"
+   }
+  },
+  "ipom_tasas_mensuales": {
+   "estado": "ok",
+   "filas": 393,
+   "variables": [
+    "ipom_tasa_adelantos_mensual",
+    "ipom_tasa_documentos_mensual",
+    "ipom_tasa_personales_mensual"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_tasa_adelantos_mensual": "2026-11-01",
+    "ipom_tasa_documentos_mensual": "2026-11-01",
+    "ipom_tasa_personales_mensual": "2026-11-01"
+   }
+  },
+  "ipom_comercio": {
+   "estado": "ok",
+   "filas": 2442,
+   "variables": [
+    "ipom_expo_cantidad",
+    "ipom_expo_cantidad_ia",
+    "ipom_expo_precio",
+    "ipom_expo_valor",
+    "ipom_impo_cantidad",
+    "ipom_impo_cantidad_ia",
+    "ipom_impo_precio",
+    "ipom_impo_valor",
+    "ipom_terminos_intercambio"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_expo_valor": "2026-10-01",
+    "ipom_expo_precio": "2026-10-01",
+    "ipom_expo_cantidad": "2026-10-01",
+    "ipom_impo_valor": "2026-10-01",
+    "ipom_impo_precio": "2026-10-01",
+    "ipom_impo_cantidad": "2026-10-01",
+    "ipom_terminos_intercambio": "2026-10-01",
+    "ipom_expo_cantidad_ia": "2026-10-01",
+    "ipom_impo_cantidad_ia": "2026-10-01"
+   }
+  },
+  "ipom_tasas_diarias": {
+   "estado": "ok",
+   "filas": 5312,
+   "variables": [
+    "ipom_tasa_adelantos_diaria",
+    "ipom_tasa_personales_diaria"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_tasa_adelantos_diaria": "2026-12-03",
+    "ipom_tasa_personales_diaria": "2026-12-03"
+   }
+  },
+  "ipom_brasil": {
+   "estado": "ok",
+   "filas": 282,
+   "variables": [
+    "ipom_br_ibc",
+    "ipom_br_industria"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_br_ibc": "2026-09-01",
+    "ipom_br_industria": "2026-09-01"
+   }
+  },
+  "ipom_mora": {
+   "estado": "ok",
+   "filas": 603,
+   "variables": [
+    "ipom_mora_empresas",
+    "ipom_mora_familias",
+    "ipom_mora_total"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_mora_total": "2026-09-01",
+    "ipom_mora_familias": "2026-09-01",
+    "ipom_mora_empresas": "2026-09-01"
+   }
+  },
+  "ipom_cnv": {
+   "estado": "ok",
+   "filas": 1119,
+   "variables": [
+    "ipom_cnv_cpd",
+    "ipom_cnv_fce",
+    "ipom_cnv_ff",
+    "ipom_cnv_on",
+    "ipom_cnv_pagares",
+    "ipom_cnv_pyme_cpd_avalados",
+    "ipom_cnv_pyme_cpd_directos",
+    "ipom_cnv_pyme_fce",
+    "ipom_cnv_pyme_ff",
+    "ipom_cnv_pyme_on",
+    "ipom_cnv_pyme_pagares",
+    "ipom_cnv_pyme_total",
+    "ipom_cnv_total"
+   ],
+   "ok_utc": "2026-12-05T19:23:40.622693+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_cnv_pyme_on": "2026-10-01",
+    "ipom_cnv_pyme_ff": "2026-10-01",
+    "ipom_cnv_pyme_cpd_avalados": "2026-10-01",
+    "ipom_cnv_pyme_cpd_directos": "2026-10-01",
+    "ipom_cnv_pyme_pagares": "2026-10-01",
+    "ipom_cnv_pyme_fce": "2026-10-01",
+    "ipom_cnv_pyme_total": "2026-10-01",
+    "ipom_cnv_total": "2026-10-01",
+    "ipom_cnv_on": "2026-10-01",
+    "ipom_cnv_cpd": "2026-10-01",
+    "ipom_cnv_pagares": "2026-10-01",
+    "ipom_cnv_ff": "2026-10-01",
+    "ipom_cnv_fce": "2026-10-01"
+   }
+  }
+ },
+ "notas": {
+  "tcr_base": "2026-10",
+  "swap_cny_millones_usado": 130010.5,
+  "dep_tesoro": "BCRA id 1266 (depósitos del gobierno en ME, en pesos) / A3500",
+  "inflacion_implicita_puntos": 2114
+ },
+ "atrasadas": [
+  "caucion_a3_pesos_1d",
+  "caucion_a3_usd_1d",
+  "repo_a3_pesos_1d",
+  "ust_10y",
+  "ust_2y",
+  "ust_30y"
+ ]
+}
