@@ -42,7 +42,9 @@ def parsear(texto, fecha):
     mes = MESES[fecha.month - 1]
     if not re.search(rf'{mes}\s+(?:de\s+)?{fecha.year}', t[:3000]):
         raise ValueError('PDF BCRA: período incorrecto')
-    n = r'(\d+(?:\.\s*\d{3})*)'
+    # El PDF puede intercalar espacios dentro de un grupo de miles (2.9 61).
+    # Exigir la unidad evita que se lea un prefijo como si fuera el importe completo.
+    n = r'(\d+(?:\s*\.\s*\d(?:\s*\d){2})*)(?=\s+millones\b)'
     personas = saldo(t, [r'personas humanas\s+realizaron (compras|ventas) netas de moneda extranjera por usd\s+' + n,
         r'personas humanas tuvieron la mayor (compra|venta) neta sectorial de moneda extranjera del mes por usd\s+' + n], 'personas humanas')
     cc = saldo(t, [r'(superavit|deficit) de (?:la )?cuenta corriente de usd\s+' + n,
@@ -63,7 +65,7 @@ def parsear(texto, fecha):
     patron = r'(superavitarios|deficitarios) fueron\s+(.{1,350}?)\s+con\s+(?:compras (?:netas )?por\s+)?(.{1,220}?)(?:respectivamente|en ese orden|mientras que)'
     for sentido, etiquetas, cifras in re.findall(patron, t):
         sectores = sorted((etiquetas.index(nombre), key) for nombre, key in nombres.items() if nombre in etiquetas)
-        montos = [float(v.replace('.', '').replace(' ', '')) for v in re.findall(r'usd\s+' + n + r'\s+millones', cifras)]
+        montos = [float(v.replace('.', '').replace(' ', '')) for v in re.findall(r'usd\s+' + n, cifras)]
         if not sectores or len(sectores) != len(montos):
             raise ValueError('PDF BCRA: no se pudo vincular la lista de sectores con sus importes')
         for (_, key), v in zip(sectores, montos):

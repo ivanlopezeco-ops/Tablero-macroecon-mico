@@ -38,6 +38,14 @@ class PDF(unittest.TestCase):
         r = P.parsear(t, dt.date(2026, 9, 1))
         self.assertEqual((r['mineria'], r['energia'], r['alimentos']), (1665, 832, 715))
 
+    def test_importe_partido_en_una_repeticion_del_pdf(self):
+        t = TEXTO.replace('3.313 millones', '2.9 61 millones')
+        repeticion = ' Oleaginosas y Cereales fue el principal oferente con ventas netas por USD {} millones.'
+        fecha = dt.date(2026, 9, 1)
+        self.assertEqual(P.parsear(t + repeticion.format('2.961'), fecha)['agro'], 2961)
+        with self.assertRaisesRegex(ValueError, 'oleaginosas y cereales'):
+            P.parsear(t + repeticion.format('2.962'), fecha)
+
     def test_rechaza_periodo_incorrecto_y_cifras_contradictorias(self):
         with self.assertRaises(ValueError): P.parsear(TEXTO, dt.date(2026, 8, 1))
         t = TEXTO + ' Las Personas Humanas realizaron compras netas de moneda extranjera por USD 9.999 millones.'
