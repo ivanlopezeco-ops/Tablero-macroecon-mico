@@ -1,0 +1,441 @@
+{
+ "corrida_utc": "2026-12-19T16:00:38.340997",
+ "modo": "completo",
+ "fuentes": {
+  "byma_intradia": {
+   "estado": "ok",
+   "filas": 0,
+   "ok_utc": "2026-12-19T15:49:02.835401"
+  },
+  "ambito_riesgo": {
+   "estado": "ok",
+   "filas": 30,
+   "ok_utc": "2026-12-19T15:49:03.139660"
+  },
+  "bcra": {
+   "estado": "ok",
+   "filas": 90791,
+   "ok_utc": "2026-12-19T15:49:24.596287"
+  },
+  "bcra_cny": {
+   "estado": "ok",
+   "filas": 737,
+   "ok_utc": "2026-12-19T15:49:30.421547"
+  },
+  "bcrd_embi": {
+   "estado": "ok",
+   "filas": 84541,
+   "ok_utc": "2026-12-19T15:49:31.565519"
+  },
+  "argentinadatos": {
+   "estado": "ok",
+   "filas": 15842,
+   "ok_utc": "2026-12-19T15:49:32.299136"
+  },
+  "byma_historicos": {
+   "estado": "ok",
+   "filas": 2904,
+   "ok_utc": "2026-12-19T15:49:37.497520"
+  },
+  "bonos_historicos": {
+   "estado": "ok",
+   "filas": 25751,
+   "ok_utc": "2026-12-19T15:50:20.319434"
+  },
+  "rofex_futuros": {
+   "estado": "ok",
+   "filas": 19686,
+   "ok_utc": "2026-12-19T15:50:35.344659"
+  },
+  "cammesa": {
+   "estado": "ok",
+   "filas": 1,
+   "ok_utc": "2026-12-19T15:50:36.568020"
+  },
+  "treasury": {
+   "estado": "ok",
+   "filas": 19238,
+   "ok_utc": "2026-12-19T15:50:42.561646"
+  },
+  "yahoo": {
+   "estado": "ok",
+   "filas": 141299,
+   "ok_utc": "2026-12-19T15:50:45.984312"
+  },
+  "byma_merval_web": {
+   "estado": "ok",
+   "filas": 1,
+   "ok_utc": "2026-12-19T15:50:46.257719"
+  },
+  "byma_indices": {
+   "estado": "PARCIAL",
+   "filas": 2,
+   "ok_utc": "2026-12-19T15:50:46.783714",
+   "error": "MSCI MERVAL: BYMA devolvió la cotización sin fecha; se conserva el último dato fechado",
+   "error_desde": "2026-12-19T16:00:38.340921"
+  },
+  "datos_gob": {
+   "estado": "ok",
+   "filas": 1842,
+   "ok_utc": "2026-12-19T15:51:17.323930"
+  },
+  "indec_ipc": {
+   "estado": "ok",
+   "filas": 240,
+   "ok_utc": "2026-12-19T15:51:23.360079"
+  },
+  "indec_emae": {
+   "estado": "ok",
+   "filas": 273,
+   "ok_utc": "2026-12-19T15:51:25.139507"
+  },
+  "indec_industria": {
+   "estado": "ok",
+   "filas": 3052,
+   "ok_utc": "2026-12-19T15:51:35.547328"
+  },
+  "indec_ica": {
+   "estado": "ok",
+   "filas": 886,
+   "ok_utc": "2026-12-19T15:51:37.508546"
+  },
+  "bls_cpi": {
+   "estado": "ok",
+   "filas": 154,
+   "ok_utc": "2026-12-19T15:51:38.220656"
+  },
+  "rem": {
+   "estado": "ok",
+   "filas": 324,
+   "ok_utc": "2026-12-19T15:51:39.766804"
+  },
+  "itcrm": {
+   "estado": "ok",
+   "filas": 32832,
+   "ok_utc": "2026-12-19T15:51:43.887968",
+   "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/itcrm-serie.xlsx"
+  },
+  "balance_cambiario": {
+   "estado": "ok",
+   "filas": 30910,
+   "ok_utc": "2026-12-19T15:51:47.558399",
+   "version_fuente": 2,
+   "conciliaciones": [
+    {
+     "total": "bc_cuenta_corriente",
+     "meses": 286,
+     "diferencia_maxima": 4.547473508864641e-13
+    },
+    {
+     "total": "bc_cuenta_financiera",
+     "meses": 286,
+     "diferencia_maxima": 3.637978807091713e-12
+    },
+    {
+     "total": "bcs_total",
+     "meses": 286,
+     "diferencia_maxima": 3.637978807091713e-12
+    },
+    {
+     "total": "bc_bienes",
+     "meses": 286,
+     "diferencia_maxima": 0.0
+    },
+    {
+     "total": "bc_cobros_exportaciones",
+     "meses": 286,
+     "diferencia_maxima": 0.00020000000040454324
+    },
+    {
+     "total": "mcc_pagos_importaciones",
+     "meses": 286,
+     "diferencia_maxima": 0.00010000000020227162
+    },
+    {
+     "total": "bc_billetes_divisas_spnf",
+     "meses": 286,
+     "diferencia_maxima": 0.00020000000040454324
+    },
+    {
+     "total": "bc_prestamos_titulos_deuda",
+     "meses": 286,
+     "diferencia_maxima": 0.00020000000006348273
+    },
+    {
+     "total": "bc_utilidades_egresos",
+     "meses": 286,
+     "diferencia_maxima": 0.00010000000008858478
+    },
+    {
+     "total": "bc_rentas_egresos",
+     "meses": 286,
+     "diferencia_maxima": 0.00010000000020227162
+    },
+    {
+     "total": "bc_var_reservas_transacciones",
+     "meses": 286,
+     "diferencia_maxima": 1.8189894035458565e-12
+    },
+    {
+     "total": "bc_var_reservas_contable",
+     "meses": 286,
+     "diferencia_maxima": 2.2737367544323206e-13
+    },
+    {
+     "total": "bc_viajes_pasajes_neto",
+     "meses": 16,
+     "diferencia_maxima": 0.0
+    }
+   ],
+   "resumen_pdf": {
+    "fecha": "2026-10-01",
+    "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-mercado-cambios-balance-cambiario-2026-10.pdf",
+    "valores": {
+     "personas": -3505.0,
+     "cuenta_corriente": 2200.0,
+     "cuenta_financiera": 536.0,
+     "energia": 1548.0,
+     "alimentos": 872.0,
+     "mineria": 851.0,
+     "quimica": -525.0,
+     "comercio": -409.0,
+     "automotriz": -396.0,
+     "maquinarias": -364.0,
+     "agro": 2961.0
+    },
+    "sha256": "46be193ad74c1e324a056469dd2872b2c6cee42fd58148421caeecc977c20c7e",
+    "consulta_utc": "2026-12-19T15:51:47.552902+00:00",
+    "cobertura": "Resultado del informe PDF, con exclusión de cancelaciones de deudas locales por tarjetas. Valores redondeados por BCRA; no se empalma con el registro del Excel."
+   }
+  },
+  "a3_mae": {
+   "estado": "ok",
+   "filas": 5757,
+   "ok_utc": "2026-12-19T15:57:59.370714"
+  },
+  "servicio_deuda": {
+   "estado": "ok",
+   "filas": 24,
+   "ok_utc": "2026-12-19T15:57:59.371971"
+  },
+  "calendario_indec": {
+   "estado": "ok",
+   "filas": 157,
+   "ok_utc": "2026-12-19T15:58:06.721947"
+  },
+  "licitaciones": {
+   "estado": "ok",
+   "filas": 63,
+   "ok_utc": "2026-12-19T15:58:08.290260"
+  },
+  "lecaps": {
+   "estado": "ok",
+   "filas": 4249
+  },
+  "cer_bonos": {
+   "estado": "ok",
+   "filas": 3442,
+   "ok_utc": "2026-12-19T15:59:54.108881"
+  },
+  "byma_snapshots": {
+   "estado": "ok",
+   "filas": 0
+  },
+  "byma_cierres_iamc": {
+   "estado": "ok",
+   "filas": 2258,
+   "ultimo_cierre": "2026-12-18",
+   "ok_utc": "2026-12-19T15:59:56.241415"
+  },
+  "ampliacion": {
+   "estado": "ok",
+   "filas": 68,
+   "ok_utc": "2026-12-19T16:00:14.571062"
+  },
+  "ipom_fed": {
+   "estado": "ok",
+   "filas": 6008,
+   "variables": [
+    "ipom_fed_piso",
+    "ipom_fed_techo"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 2,
+   "hasta": {
+    "ipom_fed_piso": "2026-12-17",
+    "ipom_fed_techo": "2026-12-17"
+   }
+  },
+  "ipom_pce": {
+   "estado": "ok",
+   "filas": 826,
+   "variables": [
+    "ipom_pce_general",
+    "ipom_pce_general_ia",
+    "ipom_pce_general_mensual",
+    "ipom_pce_nucleo",
+    "ipom_pce_nucleo_ia",
+    "ipom_pce_nucleo_mensual"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 2,
+   "hasta": {
+    "ipom_pce_general": "2026-10-01",
+    "ipom_pce_general_mensual": "2026-10-01",
+    "ipom_pce_general_ia": "2026-10-01",
+    "ipom_pce_nucleo": "2026-10-01",
+    "ipom_pce_nucleo_mensual": "2026-10-01",
+    "ipom_pce_nucleo_ia": "2026-10-01"
+   }
+  },
+  "ipom_tasas_mensuales": {
+   "estado": "ok",
+   "filas": 393,
+   "variables": [
+    "ipom_tasa_adelantos_mensual",
+    "ipom_tasa_documentos_mensual",
+    "ipom_tasa_personales_mensual"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_tasa_adelantos_mensual": "2026-11-01",
+    "ipom_tasa_documentos_mensual": "2026-11-01",
+    "ipom_tasa_personales_mensual": "2026-11-01"
+   }
+  },
+  "ipom_comercio": {
+   "estado": "ok",
+   "filas": 2451,
+   "variables": [
+    "ipom_expo_cantidad",
+    "ipom_expo_cantidad_ia",
+    "ipom_expo_precio",
+    "ipom_expo_valor",
+    "ipom_impo_cantidad",
+    "ipom_impo_cantidad_ia",
+    "ipom_impo_precio",
+    "ipom_impo_valor",
+    "ipom_terminos_intercambio"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_expo_valor": "2026-11-01",
+    "ipom_expo_precio": "2026-11-01",
+    "ipom_expo_cantidad": "2026-11-01",
+    "ipom_impo_valor": "2026-11-01",
+    "ipom_impo_precio": "2026-11-01",
+    "ipom_impo_cantidad": "2026-11-01",
+    "ipom_terminos_intercambio": "2026-11-01",
+    "ipom_expo_cantidad_ia": "2026-11-01",
+    "ipom_impo_cantidad_ia": "2026-11-01"
+   }
+  },
+  "ipom_brasil": {
+   "estado": "ok",
+   "filas": 284,
+   "variables": [
+    "ipom_br_ibc",
+    "ipom_br_industria"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_br_ibc": "2026-10-01",
+    "ipom_br_industria": "2026-10-01"
+   }
+  },
+  "ipom_tasas_diarias": {
+   "estado": "ok",
+   "filas": 5328,
+   "variables": [
+    "ipom_tasa_adelantos_diaria",
+    "ipom_tasa_personales_diaria"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_tasa_adelantos_diaria": "2026-12-17",
+    "ipom_tasa_personales_diaria": "2026-12-17"
+   }
+  },
+  "ipom_mora": {
+   "estado": "ok",
+   "filas": 606,
+   "variables": [
+    "ipom_mora_empresas",
+    "ipom_mora_familias",
+    "ipom_mora_total"
+   ],
+   "ok_utc": "2026-12-19T16:00:14.576062+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_mora_total": "2026-10-01",
+    "ipom_mora_familias": "2026-10-01",
+    "ipom_mora_empresas": "2026-10-01"
+   }
+  },
+  "ipom_cnv": {
+   "estado": "PARCIAL",
+   "filas": 1119,
+   "variables": [
+    "ipom_cnv_cpd",
+    "ipom_cnv_fce",
+    "ipom_cnv_ff",
+    "ipom_cnv_on",
+    "ipom_cnv_pagares",
+    "ipom_cnv_pyme_cpd_avalados",
+    "ipom_cnv_pyme_cpd_directos",
+    "ipom_cnv_pyme_fce",
+    "ipom_cnv_pyme_ff",
+    "ipom_cnv_pyme_on",
+    "ipom_cnv_pyme_pagares",
+    "ipom_cnv_pyme_total",
+    "ipom_cnv_total"
+   ],
+   "ok_utc": "2026-12-16T05:01:54.478416+00:00",
+   "cache": true,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_cnv_pyme_on": "2026-10-01",
+    "ipom_cnv_pyme_ff": "2026-10-01",
+    "ipom_cnv_pyme_cpd_avalados": "2026-10-01",
+    "ipom_cnv_pyme_cpd_directos": "2026-10-01",
+    "ipom_cnv_pyme_pagares": "2026-10-01",
+    "ipom_cnv_pyme_fce": "2026-10-01",
+    "ipom_cnv_pyme_total": "2026-10-01",
+    "ipom_cnv_total": "2026-10-01",
+    "ipom_cnv_on": "2026-10-01",
+    "ipom_cnv_cpd": "2026-10-01",
+    "ipom_cnv_pagares": "2026-10-01",
+    "ipom_cnv_ff": "2026-10-01",
+    "ipom_cnv_fce": "2026-10-01"
+   },
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://back.argentina.gob.ar/sites/default/files/informe_financiamiento_octubre_2026_1.pdf",
+   "error_desde": "2026-12-16T20:18:09.842332"
+  }
+ },
+ "notas": {
+  "tcr_base": "2026-11",
+  "swap_cny_millones_usado": 130010.5,
+  "dep_tesoro": "BCRA id 1266 (depósitos del gobierno en ME, en pesos) / A3500",
+  "inflacion_implicita_puntos": 2159
+ },
+ "atrasadas": [
+  "caucion_a3_pesos_1d",
+  "caucion_a3_usd_1d",
+  "recaudacion_dga",
+  "recaudacion_dgi",
+  "recaudacion_total",
+  "rem_inflacion_12m",
+  "repo_a3_pesos_1d"
+ ]
+}
