@@ -1,0 +1,718 @@
+{
+ "corrida_utc": "2026-12-26T17:01:34.755256",
+ "modo": "completo",
+ "fuentes": {
+  "byma_intradia": {
+   "estado": "ok",
+   "filas": 0,
+   "ok_utc": "2026-12-26T16:50:03.576483"
+  },
+  "ambito_riesgo": {
+   "estado": "ok",
+   "filas": 30,
+   "ok_utc": "2026-12-26T16:50:03.776311"
+  },
+  "bcra": {
+   "estado": "ok",
+   "filas": 90870,
+   "ok_utc": "2026-12-26T16:50:31.566374"
+  },
+  "bcra_cny": {
+   "estado": "ok",
+   "filas": 741,
+   "ok_utc": "2026-12-26T16:50:37.232635"
+  },
+  "bcrd_embi": {
+   "estado": "ok",
+   "filas": 84617,
+   "ok_utc": "2026-12-26T16:50:39.421077"
+  },
+  "argentinadatos": {
+   "estado": "ok",
+   "filas": 15861,
+   "ok_utc": "2026-12-26T16:50:40.182763"
+  },
+  "byma_historicos": {
+   "estado": "ok",
+   "filas": 2904,
+   "ok_utc": "2026-12-26T16:50:44.781168"
+  },
+  "bonos_historicos": {
+   "estado": "ok",
+   "filas": 25823,
+   "ok_utc": "2026-12-26T16:51:27.483760"
+  },
+  "rofex_futuros": {
+   "estado": "ERROR",
+   "error": "HTTPError: 403 Client Error: Site Disabled for url: https://apicem.matbarofex.com.ar/api/v2/closing-prices?product=DLR&from=2019-01-01&to=2019-04-01&version=v2&pageSize=1000&page=1",
+   "traza": "= fn()\n        ^^^^\n  File \"/home/runner/work/Tablero-macroecon-mico/Tablero-macroecon-mico/pipeline/fuentes.py\", line 290, in rofex_futuros\n    j = _get(\"https://apicem.matbarofex.com.ar/api/v2/closing-prices\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Tablero-macroecon-mico/Tablero-macroecon-mico/pipeline/fuentes.py\", line 45, in _get\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Site Disabled for url: https://apicem.matbarofex.com.ar/api/v2/closing-prices?product=DLR&from=2019-01-01&to=2019-04-01&version=v2&pageSize=1000&page=1\n",
+   "error_desde": "2026-12-25T00:06:22.851718"
+  },
+  "cammesa": {
+   "estado": "ok",
+   "filas": 1,
+   "ok_utc": "2026-12-26T16:51:41.773502"
+  },
+  "treasury": {
+   "estado": "ok",
+   "filas": 19250,
+   "ok_utc": "2026-12-26T16:51:48.515480"
+  },
+  "yahoo": {
+   "estado": "ok",
+   "filas": 141399,
+   "ok_utc": "2026-12-26T16:51:52.129383"
+  },
+  "byma_merval_web": {
+   "estado": "ok",
+   "filas": 1,
+   "ok_utc": "2026-12-26T16:51:52.238889"
+  },
+  "byma_indices": {
+   "estado": "PARCIAL",
+   "filas": 2,
+   "ok_utc": "2026-12-26T16:51:52.980000",
+   "error": "MSCI MERVAL: BYMA devolvió la cotización sin fecha; se conserva el último dato fechado",
+   "error_desde": "2026-12-25T17:42:29.618625"
+  },
+  "datos_gob": {
+   "estado": "ok",
+   "filas": 1842,
+   "ok_utc": "2026-12-26T16:52:28.824857"
+  },
+  "indec_ipc": {
+   "estado": "ok",
+   "filas": 240,
+   "ok_utc": "2026-12-26T16:52:32.436217"
+  },
+  "indec_emae": {
+   "estado": "ok",
+   "filas": 274,
+   "ok_utc": "2026-12-26T16:52:33.774748"
+  },
+  "indec_industria": {
+   "estado": "ok",
+   "filas": 3052,
+   "ok_utc": "2026-12-26T16:52:40.984965"
+  },
+  "indec_ica": {
+   "estado": "ok",
+   "filas": 886,
+   "ok_utc": "2026-12-26T16:52:42.533177"
+  },
+  "bls_cpi": {
+   "estado": "ok",
+   "filas": 154,
+   "ok_utc": "2026-12-26T16:52:43.207563"
+  },
+  "rem": {
+   "estado": "ok",
+   "filas": 324,
+   "ok_utc": "2026-12-26T16:52:44.653571"
+  },
+  "itcrm": {
+   "estado": "ok",
+   "filas": 32847,
+   "ok_utc": "2026-12-26T16:52:49.388274",
+   "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/itcrm-serie.xlsx"
+  },
+  "balance_cambiario": {
+   "estado": "ok",
+   "filas": 30910,
+   "ok_utc": "2026-12-26T16:52:52.693221",
+   "version_fuente": 2,
+   "conciliaciones": [
+    {
+     "total": "bc_cuenta_corriente",
+     "meses": 286,
+     "diferencia_maxima": 4.547473508864641e-13
+    },
+    {
+     "total": "bc_cuenta_financiera",
+     "meses": 286,
+     "diferencia_maxima": 3.637978807091713e-12
+    },
+    {
+     "total": "bcs_total",
+     "meses": 286,
+     "diferencia_maxima": 3.637978807091713e-12
+    },
+    {
+     "total": "bc_bienes",
+     "meses": 286,
+     "diferencia_maxima": 0.0
+    },
+    {
+     "total": "bc_cobros_exportaciones",
+     "meses": 286,
+     "diferencia_maxima": 0.00020000000040454324
+    },
+    {
+     "total": "mcc_pagos_importaciones",
+     "meses": 286,
+     "diferencia_maxima": 0.00010000000020227162
+    },
+    {
+     "total": "bc_billetes_divisas_spnf",
+     "meses": 286,
+     "diferencia_maxima": 0.00020000000040454324
+    },
+    {
+     "total": "bc_prestamos_titulos_deuda",
+     "meses": 286,
+     "diferencia_maxima": 0.00020000000006348273
+    },
+    {
+     "total": "bc_utilidades_egresos",
+     "meses": 286,
+     "diferencia_maxima": 0.00010000000008858478
+    },
+    {
+     "total": "bc_rentas_egresos",
+     "meses": 286,
+     "diferencia_maxima": 0.00010000000020227162
+    },
+    {
+     "total": "bc_var_reservas_transacciones",
+     "meses": 286,
+     "diferencia_maxima": 1.8189894035458565e-12
+    },
+    {
+     "total": "bc_var_reservas_contable",
+     "meses": 286,
+     "diferencia_maxima": 2.2737367544323206e-13
+    },
+    {
+     "total": "bc_viajes_pasajes_neto",
+     "meses": 16,
+     "diferencia_maxima": 0.0
+    }
+   ],
+   "resumen_pdf": {
+    "fecha": "2026-10-01",
+    "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-mercado-cambios-balance-cambiario-2026-10.pdf",
+    "valores": {
+     "personas": -3505.0,
+     "cuenta_corriente": 2200.0,
+     "cuenta_financiera": 536.0,
+     "energia": 1548.0,
+     "alimentos": 872.0,
+     "mineria": 851.0,
+     "quimica": -525.0,
+     "comercio": -409.0,
+     "automotriz": -396.0,
+     "maquinarias": -364.0,
+     "agro": 2961.0
+    },
+    "sha256": "46be193ad74c1e324a056469dd2872b2c6cee42fd58148421caeecc977c20c7e",
+    "consulta_utc": "2026-12-26T16:52:52.688554+00:00",
+    "cobertura": "Resultado del informe PDF, con exclusión de cancelaciones de deudas locales por tarjetas. Valores redondeados por BCRA; no se empalma con el registro del Excel."
+   }
+  },
+  "a3_mae": {
+   "estado": "ok",
+   "filas": 5756,
+   "ok_utc": "2026-12-26T16:59:18.667596"
+  },
+  "servicio_deuda": {
+   "estado": "ok",
+   "filas": 24,
+   "ok_utc": "2026-12-26T16:59:18.669045"
+  },
+  "calendario_indec": {
+   "estado": "ok",
+   "filas": 157,
+   "ok_utc": "2026-12-26T16:59:22.121529"
+  },
+  "licitaciones": {
+   "estado": "ok",
+   "filas": 63,
+   "ok_utc": "2026-12-26T16:59:23.873592"
+  },
+  "lecaps": {
+   "estado": "ok",
+   "filas": 4217
+  },
+  "cer_bonos": {
+   "estado": "ok",
+   "filas": 3478,
+   "ok_utc": "2026-12-26T17:00:44.354908"
+  },
+  "byma_snapshots": {
+   "estado": "ok",
+   "filas": 0
+  },
+  "byma_cierres_iamc": {
+   "estado": "ok",
+   "filas": 2613,
+   "ultimo_cierre": "2026-12-24",
+   "ok_utc": "2026-12-26T17:00:46.562701"
+  },
+  "ampliacion": {
+   "estado": "ok",
+   "filas": 68,
+   "ok_utc": "2026-12-26T17:01:08.351206"
+  },
+  "ipom_fed": {
+   "estado": "ok",
+   "filas": 6016,
+   "variables": [
+    "ipom_fed_piso",
+    "ipom_fed_techo"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 2,
+   "hasta": {
+    "ipom_fed_piso": "2026-12-23",
+    "ipom_fed_techo": "2026-12-23"
+   }
+  },
+  "ipom_pce": {
+   "estado": "ok",
+   "filas": 832,
+   "variables": [
+    "ipom_pce_general",
+    "ipom_pce_general_ia",
+    "ipom_pce_general_mensual",
+    "ipom_pce_nucleo",
+    "ipom_pce_nucleo_ia",
+    "ipom_pce_nucleo_mensual"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 2,
+   "hasta": {
+    "ipom_pce_general": "2026-11-01",
+    "ipom_pce_general_mensual": "2026-11-01",
+    "ipom_pce_general_ia": "2026-11-01",
+    "ipom_pce_nucleo": "2026-11-01",
+    "ipom_pce_nucleo_mensual": "2026-11-01",
+    "ipom_pce_nucleo_ia": "2026-11-01"
+   }
+  },
+  "ipom_tasas_mensuales": {
+   "estado": "ok",
+   "filas": 393,
+   "variables": [
+    "ipom_tasa_adelantos_mensual",
+    "ipom_tasa_documentos_mensual",
+    "ipom_tasa_personales_mensual"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_tasa_adelantos_mensual": "2026-11-01",
+    "ipom_tasa_documentos_mensual": "2026-11-01",
+    "ipom_tasa_personales_mensual": "2026-11-01"
+   }
+  },
+  "ipom_comercio": {
+   "estado": "ok",
+   "filas": 2451,
+   "variables": [
+    "ipom_expo_cantidad",
+    "ipom_expo_cantidad_ia",
+    "ipom_expo_precio",
+    "ipom_expo_valor",
+    "ipom_impo_cantidad",
+    "ipom_impo_cantidad_ia",
+    "ipom_impo_precio",
+    "ipom_impo_valor",
+    "ipom_terminos_intercambio"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_expo_valor": "2026-11-01",
+    "ipom_expo_precio": "2026-11-01",
+    "ipom_expo_cantidad": "2026-11-01",
+    "ipom_impo_valor": "2026-11-01",
+    "ipom_impo_precio": "2026-11-01",
+    "ipom_impo_cantidad": "2026-11-01",
+    "ipom_terminos_intercambio": "2026-11-01",
+    "ipom_expo_cantidad_ia": "2026-11-01",
+    "ipom_impo_cantidad_ia": "2026-11-01"
+   }
+  },
+  "ipom_brasil": {
+   "estado": "ok",
+   "filas": 284,
+   "variables": [
+    "ipom_br_ibc",
+    "ipom_br_industria"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_br_ibc": "2026-10-01",
+    "ipom_br_industria": "2026-10-01"
+   }
+  },
+  "ipom_tasas_diarias": {
+   "estado": "ok",
+   "filas": 5336,
+   "variables": [
+    "ipom_tasa_adelantos_diaria",
+    "ipom_tasa_personales_diaria"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_tasa_adelantos_diaria": "2026-12-23",
+    "ipom_tasa_personales_diaria": "2026-12-23"
+   }
+  },
+  "ipom_mora": {
+   "estado": "ok",
+   "filas": 606,
+   "variables": [
+    "ipom_mora_empresas",
+    "ipom_mora_familias",
+    "ipom_mora_total"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_mora_total": "2026-10-01",
+    "ipom_mora_familias": "2026-10-01",
+    "ipom_mora_empresas": "2026-10-01"
+   }
+  },
+  "ipom_cnv": {
+   "estado": "ok",
+   "filas": 1132,
+   "variables": [
+    "ipom_cnv_cpd",
+    "ipom_cnv_fce",
+    "ipom_cnv_ff",
+    "ipom_cnv_on",
+    "ipom_cnv_pagares",
+    "ipom_cnv_pyme_cpd_avalados",
+    "ipom_cnv_pyme_cpd_directos",
+    "ipom_cnv_pyme_fce",
+    "ipom_cnv_pyme_ff",
+    "ipom_cnv_pyme_on",
+    "ipom_cnv_pyme_pagares",
+    "ipom_cnv_pyme_total",
+    "ipom_cnv_total"
+   ],
+   "ok_utc": "2026-12-26T17:01:08.358698+00:00",
+   "cache": false,
+   "version_fuente": 1,
+   "hasta": {
+    "ipom_cnv_pyme_on": "2026-11-01",
+    "ipom_cnv_pyme_ff": "2026-11-01",
+    "ipom_cnv_pyme_cpd_avalados": "2026-11-01",
+    "ipom_cnv_pyme_cpd_directos": "2026-11-01",
+    "ipom_cnv_pyme_pagares": "2026-11-01",
+    "ipom_cnv_pyme_fce": "2026-11-01",
+    "ipom_cnv_pyme_total": "2026-11-01",
+    "ipom_cnv_total": "2026-11-01",
+    "ipom_cnv_on": "2026-11-01",
+    "ipom_cnv_cpd": "2026-11-01",
+    "ipom_cnv_pagares": "2026-11-01",
+    "ipom_cnv_ff": "2026-11-01",
+    "ipom_cnv_fce": "2026-11-01"
+   }
+  }
+ },
+ "notas": {
+  "tcr_base": "2026-11",
+  "swap_cny_millones_usado": 130010.5,
+  "dep_tesoro": "BCRA id 1266 (depósitos del gobierno en ME, en pesos) / A3500",
+  "inflacion_implicita_puntos": 2179
+ },
+ "atrasadas": [
+  "adr_bbar",
+  "adr_bma",
+  "adr_cepu",
+  "adr_cresy",
+  "adr_edn",
+  "adr_ggal",
+  "adr_irs",
+  "adr_loma",
+  "adr_pam",
+  "adr_supv",
+  "adr_teo",
+  "adr_tgs",
+  "adr_vist",
+  "adr_ypf",
+  "al30_ars",
+  "al30_usd_ccl",
+  "al30_usd_mep",
+  "badlar",
+  "baibar",
+  "banda_piso",
+  "banda_techo",
+  "bono_ae38_ars",
+  "bono_ae38_ccl",
+  "bono_ae38_mep",
+  "bono_al29_ars",
+  "bono_al29_ccl",
+  "bono_al29_mep",
+  "bono_al30_ars",
+  "bono_al30_ccl",
+  "bono_al30_mep",
+  "bono_al35_ars",
+  "bono_al35_ccl",
+  "bono_al35_mep",
+  "bono_al41_ars",
+  "bono_al41_ccl",
+  "bono_al41_mep",
+  "bono_an29_ars",
+  "bono_an29_ccl",
+  "bono_an29_mep",
+  "bono_ao27_ars",
+  "bono_ao27_ccl",
+  "bono_ao27_mep",
+  "bono_ao28_ars",
+  "bono_ao28_ccl",
+  "bono_ao28_mep",
+  "bono_ao29_ars",
+  "bono_ao29_ccl",
+  "bono_ao29_mep",
+  "bono_bpoa7_ars",
+  "bono_bpoa7_ccl",
+  "bono_bpoa7_mep",
+  "bono_bpoa8_ars",
+  "bono_bpoa8_ccl",
+  "bono_bpoa8_mep",
+  "bono_bpob7_ars",
+  "bono_bpob7_ccl",
+  "bono_bpob7_mep",
+  "bono_bpob8_ars",
+  "bono_bpob8_ccl",
+  "bono_bpob8_mep",
+  "bono_bpoc7_ars",
+  "bono_bpoc7_ccl",
+  "bono_bpoc7_mep",
+  "bono_bpod7_ars",
+  "bono_bpod7_ccl",
+  "bono_bpod7_mep",
+  "bono_cx_ae38_ccl",
+  "bono_cx_ae38_mep",
+  "bono_cx_al29_ccl",
+  "bono_cx_al29_mep",
+  "bono_cx_al30_ccl",
+  "bono_cx_al30_mep",
+  "bono_cx_al35_ccl",
+  "bono_cx_al35_mep",
+  "bono_cx_al41_ccl",
+  "bono_cx_al41_mep",
+  "bono_cx_an29_ccl",
+  "bono_cx_an29_mep",
+  "bono_cx_ao27_ccl",
+  "bono_cx_ao27_mep",
+  "bono_cx_ao28_ccl",
+  "bono_cx_ao28_mep",
+  "bono_cx_ao29_ccl",
+  "bono_cx_ao29_mep",
+  "bono_cx_bpoa7_ccl",
+  "bono_cx_bpoa7_mep",
+  "bono_cx_bpoa8_ccl",
+  "bono_cx_bpoa8_mep",
+  "bono_cx_bpob7_ccl",
+  "bono_cx_bpob7_mep",
+  "bono_cx_bpob8_ccl",
+  "bono_cx_bpob8_mep",
+  "bono_cx_bpoc7_ccl",
+  "bono_cx_bpoc7_mep",
+  "bono_cx_bpod7_ccl",
+  "bono_cx_bpod7_mep",
+  "bono_cx_gd29_ccl",
+  "bono_cx_gd29_mep",
+  "bono_cx_gd30_ccl",
+  "bono_cx_gd30_mep",
+  "bono_cx_gd35_ccl",
+  "bono_cx_gd35_mep",
+  "bono_cx_gd38_ccl",
+  "bono_cx_gd38_mep",
+  "bono_cx_gd41_ccl",
+  "bono_cx_gd41_mep",
+  "bono_cx_gd46_ccl",
+  "bono_cx_gd46_mep",
+  "bono_gd29_ars",
+  "bono_gd29_ccl",
+  "bono_gd29_mep",
+  "bono_gd30_ars",
+  "bono_gd30_ccl",
+  "bono_gd30_mep",
+  "bono_gd35_ars",
+  "bono_gd35_ccl",
+  "bono_gd35_mep",
+  "bono_gd38_ars",
+  "bono_gd38_ccl",
+  "bono_gd38_mep",
+  "bono_gd41_ars",
+  "bono_gd41_ccl",
+  "bono_gd41_mep",
+  "bono_gd46_ars",
+  "bono_gd46_ccl",
+  "bono_gd46_mep",
+  "bono_md_ae38_ccl",
+  "bono_md_ae38_mep",
+  "bono_md_al29_ccl",
+  "bono_md_al29_mep",
+  "bono_md_al30_ccl",
+  "bono_md_al30_mep",
+  "bono_md_al35_ccl",
+  "bono_md_al35_mep",
+  "bono_md_al41_ccl",
+  "bono_md_al41_mep",
+  "bono_md_an29_ccl",
+  "bono_md_an29_mep",
+  "bono_md_ao27_ccl",
+  "bono_md_ao27_mep",
+  "bono_md_ao28_ccl",
+  "bono_md_ao28_mep",
+  "bono_md_ao29_ccl",
+  "bono_md_ao29_mep",
+  "bono_md_bpoa7_ccl",
+  "bono_md_bpoa7_mep",
+  "bono_md_bpoa8_ccl",
+  "bono_md_bpoa8_mep",
+  "bono_md_bpob7_ccl",
+  "bono_md_bpob7_mep",
+  "bono_md_bpob8_ccl",
+  "bono_md_bpob8_mep",
+  "bono_md_bpoc7_ccl",
+  "bono_md_bpoc7_mep",
+  "bono_md_bpod7_ccl",
+  "bono_md_bpod7_mep",
+  "bono_md_gd29_ccl",
+  "bono_md_gd29_mep",
+  "bono_md_gd30_ccl",
+  "bono_md_gd30_mep",
+  "bono_md_gd35_ccl",
+  "bono_md_gd35_mep",
+  "bono_md_gd38_ccl",
+  "bono_md_gd38_mep",
+  "bono_md_gd41_ccl",
+  "bono_md_gd41_mep",
+  "bono_md_gd46_ccl",
+  "bono_md_gd46_mep",
+  "bono_tir_ae38_ccl",
+  "bono_tir_ae38_mep",
+  "bono_tir_al29_ccl",
+  "bono_tir_al29_mep",
+  "bono_tir_al30_ccl",
+  "bono_tir_al30_mep",
+  "bono_tir_al35_ccl",
+  "bono_tir_al35_mep",
+  "bono_tir_al41_ccl",
+  "bono_tir_al41_mep",
+  "bono_tir_an29_ccl",
+  "bono_tir_an29_mep",
+  "bono_tir_ao27_ccl",
+  "bono_tir_ao27_mep",
+  "bono_tir_ao28_ccl",
+  "bono_tir_ao28_mep",
+  "bono_tir_ao29_ccl",
+  "bono_tir_ao29_mep",
+  "bono_tir_bpoa7_ccl",
+  "bono_tir_bpoa7_mep",
+  "bono_tir_bpoa8_ccl",
+  "bono_tir_bpoa8_mep",
+  "bono_tir_bpob7_ccl",
+  "bono_tir_bpob7_mep",
+  "bono_tir_bpob8_ccl",
+  "bono_tir_bpob8_mep",
+  "bono_tir_bpoc7_ccl",
+  "bono_tir_bpoc7_mep",
+  "bono_tir_bpod7_ccl",
+  "bono_tir_bpod7_mep",
+  "bono_tir_gd29_ccl",
+  "bono_tir_gd29_mep",
+  "bono_tir_gd30_ccl",
+  "bono_tir_gd30_mep",
+  "bono_tir_gd35_ccl",
+  "bono_tir_gd35_mep",
+  "bono_tir_gd38_ccl",
+  "bono_tir_gd38_mep",
+  "bono_tir_gd41_ccl",
+  "bono_tir_gd41_mep",
+  "bono_tir_gd46_ccl",
+  "bono_tir_gd46_mep",
+  "brecha_ccl",
+  "brent",
+  "canje_ccl_mep",
+  "carry_3m",
+  "carry_6m",
+  "caucion_a3_pesos_1d",
+  "caucion_a3_usd_1d",
+  "ccl",
+  "ccl_largo",
+  "cobre",
+  "devaluacion_implicita_3m",
+  "devaluacion_implicita_6m",
+  "distancia_techo_banda",
+  "dxy",
+  "forward_ao27_ao28",
+  "forward_tzx27_tzx28",
+  "futuro_diciembre",
+  "futuro_fin_mes",
+  "gas_natural_hh",
+  "gd35_usd_ccl",
+  "inflacion_implicita_2m",
+  "inflacion_implicita_4m",
+  "inflacion_implicita_6m",
+  "intereses_netos_spn",
+  "maiz_cbot",
+  "mep",
+  "mep_largo",
+  "merval",
+  "merval_msci",
+  "merval_usd",
+  "oro",
+  "recaudacion_dga",
+  "recaudacion_dgi",
+  "recaudacion_total",
+  "rem_inflacion_12m",
+  "repo_a3_pesos_1d",
+  "resultado_primario_spn",
+  "riesgo_pais_bolivia",
+  "riesgo_pais_brasil",
+  "riesgo_pais_chile",
+  "riesgo_pais_colombia",
+  "riesgo_pais_costa_rica",
+  "riesgo_pais_ecuador",
+  "riesgo_pais_el_salvador",
+  "riesgo_pais_global",
+  "riesgo_pais_guatemala",
+  "riesgo_pais_honduras",
+  "riesgo_pais_latam",
+  "riesgo_pais_mexico",
+  "riesgo_pais_panama",
+  "riesgo_pais_paraguay",
+  "riesgo_pais_peru",
+  "riesgo_pais_rep_dominicana",
+  "riesgo_pais_uruguay",
+  "riesgo_pais_venezuela",
+  "soja_cbot",
+  "sp500",
+  "tamar",
+  "tasa_fija_3m",
+  "tasa_fija_6m",
+  "tasa_pases_terceros_1d",
+  "tasa_plazo_fijo_30d",
+  "tasa_real_ex_ante_badlar",
+  "tasa_real_ex_ante_tamar",
+  "tc_mayorista_a3500",
+  "tcr_bilateral",
+  "tcr_bilateral_piso",
+  "tcr_bilateral_techo",
+  "trigo_cbot",
+  "usd_por_cny",
+  "ust_10y",
+  "ust_2y",
+  "ust_30y",
+  "vix",
+  "volumen_mlc"
+ ]
+}
